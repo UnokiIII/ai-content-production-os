@@ -1,5 +1,7 @@
 # AI Content Production OS
 
+[中文说明](README.zh-CN.md)
+
 An evidence-led workflow for turning public information into publishable AI,
 technology, and finance content with an AI agent.
 
