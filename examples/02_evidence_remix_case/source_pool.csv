@@ -1,0 +1,4 @@
+source_id,theme,url,title,creator,published_date,claim_supported,evidence_type,permission_note,verification_status
+SRC-A,product_demo,https://video.example.org/item-a,[Product demo page],[Publisher],[YYYY-MM-DD],C-001,demonstration,Check reuse rights; keep a source record,example_only
+SRC-B,official_context,https://official.example.org/item-b,[Official product page],[Organization],[YYYY-MM-DD],C-001,primary_context,Prefer screenshot or link if video rights are unclear,example_only
+SRC-C,independent_context,https://research.example.org/item-c,[Independent analysis],[Researcher],[YYYY-MM-DD],C-002,secondary_context,Verify claim boundaries and date,example_only

@@ -1,0 +1,4 @@
+source_id,platform,url,title_or_description,creator,time_range,local_asset,usage_status,sensitivity_note
+SRC-A,video_platform,https://video.example.org/item-a,[Product demo],[Publisher],[00:00-00:08],none,research_only,Do not publish without rights confirmation
+SRC-B,official_site,https://official.example.org/item-b,[Official context],[Organization],page,none,screenshot_or_link,Keep source label visible
+SRC-C,research_site,https://research.example.org/item-c,[Independent context],[Researcher],page,none,research_only,Check publication date and scope

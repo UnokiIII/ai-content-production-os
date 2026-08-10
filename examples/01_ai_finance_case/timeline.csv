@@ -1,0 +1,5 @@
+cue_id,start_sec,end_sec,narration,subtitle,visual_intention,source_id,qc_status
+CUE-001,0.00,3.00,"The headline is not the whole story.","The headline is not the whole story.","hook",SRC-001,pass
+CUE-002,3.00,8.00,"First separate what happened from why it matters.","What happened? Why does it matter?","question_card",SRC-001,pass
+CUE-003,8.00,15.00,"Then connect the public claim to an evidence source and an industry context source.","Claim + evidence + context","source_context","SRC-001|SRC-002",pending
+CUE-004,15.00,22.00,"The conclusion is a framework for research, not a promise about returns.","Research framework, not a return promise","risk_boundary",,pass

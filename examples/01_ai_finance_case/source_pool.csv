@@ -1,0 +1,3 @@
+source_id,theme,url,title,creator,published_date,claim_supported,evidence_type,permission_note,verification_status
+SRC-001,AI infrastructure,https://investor.example.com,[Official investor update],[Company],[YYYY-MM-DD],C-001,official_page,Verify current terms before publication,example_only
+SRC-002,AI infrastructure,https://research.example.org,[Industry context report],[Research organization],[YYYY-MM-DD],C-001,independent_context,Use only public facts and cite the source,example_only

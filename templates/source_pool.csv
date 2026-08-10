@@ -1,0 +1,2 @@
+source_id,theme,url,title,creator,published_date,claim_supported,evidence_type,permission_note,verification_status
+SRC-001,example_theme,[SOURCE_URL],[SOURCE_TITLE],[CREATOR],[YYYY-MM-DD],[CLAIM_ID],official_page,[CHECK_PERMISSION],unverified

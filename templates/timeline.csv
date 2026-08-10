@@ -1,0 +1,2 @@
+cue_id,start_sec,end_sec,narration,subtitle,visual_intention,source_id,qc_status
+CUE-001,0.00,3.00,[NARRATION],[SUBTITLE],hook,[SRC-001],pending

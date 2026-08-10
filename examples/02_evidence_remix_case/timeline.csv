@@ -1,0 +1,5 @@
+cue_id,start_sec,end_sec,claim_id,narration,subtitle,visual_intention,source_id,usage_status,qc_status
+CUE-001,0.00,2.50,C-001,"A claim needs a visible reason to believe it.","A claim needs evidence.","orient",SRC-B,research_only,pass
+CUE-002,2.50,6.50,C-001,"The official page shows the product context.","Official context","prove",SRC-B,screenshot_or_link,pending
+CUE-003,6.50,10.50,C-001,"The demo shows the function, not the business outcome.","Demo shows function, not outcome","demonstrate",SRC-A,rights_check_required,pending
+CUE-004,10.50,14.00,C-002,"An independent source adds context and uncertainty.","Context and uncertainty","qualify",SRC-C,research_only,pending

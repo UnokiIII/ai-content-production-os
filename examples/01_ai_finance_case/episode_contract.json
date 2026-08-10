@@ -1,0 +1,20 @@
+{
+  "episode_id": "demo_ai_infrastructure_001",
+  "topic": "How AI infrastructure spending becomes a content story",
+  "category": "AI_finance",
+  "audience": "Creators explaining AI business and market topics",
+  "format": "short_explainer",
+  "core_question": "What is the business story behind the infrastructure headline?",
+  "core_claims": [
+    {
+      "claim_id": "C-001",
+      "text": "A strong episode separates the headline from the evidence and the mechanism.",
+      "source_ids": ["SRC-001", "SRC-002"],
+      "evidence_need": "Official company or industry context plus one independent context source.",
+      "risk_note": "Educational framing only; no price prediction or trading instruction."
+    }
+  ],
+  "status": "ready_for_review",
+  "next_step": "Verify source context and render a timing preview",
+  "privacy": "sanitized"
+}

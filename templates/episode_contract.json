@@ -1,0 +1,20 @@
+{
+  "episode_id": "demo_episode_001",
+  "topic": "Replace with one specific topic",
+  "category": "AI_finance",
+  "audience": "AI and finance creators",
+  "format": "short_explainer",
+  "core_question": "What should the viewer understand by the end?",
+  "core_claims": [
+    {
+      "claim_id": "C-001",
+      "text": "Replace with one checkable claim",
+      "source_ids": ["SRC-001"],
+      "evidence_need": "What must be shown or cited?",
+      "risk_note": "Opinion, uncertainty, or finance boundary"
+    }
+  ],
+  "status": "draft",
+  "next_step": "Collect and verify sources",
+  "privacy": "sanitized"
+}

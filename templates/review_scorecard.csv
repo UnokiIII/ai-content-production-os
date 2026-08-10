@@ -1,0 +1,2 @@
+episode_id,version,problem,trigger,diagnosis,fix,next_time_guardrail,owner,status
+demo_episode_001,v1,[PROBLEM],[TRIGGER],[DIAGNOSIS],[FIX],[GUARDRAIL],[OWNER],open
